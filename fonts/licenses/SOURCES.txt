@@ -1,0 +1,18 @@
+Display typeface for the H1 and section H2s (V3): Unbounded Bold, the client's pick from three open-licence
+candidates (Bricolage Grotesque, Unbounded, Space Grotesk) on 2026-12-10.
+The file is the Google Fonts "latin" subset at weight 700, fetched 2026-12-10 with a Chrome user agent from the
+Google Fonts CSS API; the licence is the family's OFL.txt from the google/fonts GitHub repo (SIL Open Font
+License 1.1).
+
+ml-display-unbounded-700-latin.woff2  21212 bytes  Unbounded Bold
+  css:     https://fonts.googleapis.com/css2?family=Unbounded:wght@700&display=swap
+  woff2:   https://fonts.gstatic.com/s/unbounded/v12/Yq6F-LOTXCb04q32xlpat-6uR42XTqtG6__244rNgdyOV0c1bQ.woff2
+  licence: https://raw.githubusercontent.com/google/fonts/main/ofl/unbounded/OFL.txt  -> unbounded-OFL.txt
+
+unicode-range (the Google Fonts latin block):
+  U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F,
+  U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD
+
+Fallback metrics (size-adjust / ascent / descent / line-gap against Arial Bold, from the file's OS/2 typo metrics
+and the average advance of the page's heading text):
+  unbounded  130.76% / 76.09% / 18.74% / 0%

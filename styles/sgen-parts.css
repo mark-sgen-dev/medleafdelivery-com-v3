@@ -1,0 +1,34 @@
+/* sgen-parts.css - the few rules the standard's own wrappers need. How a part LOOKS is the design's. */
+[data-drawer][hidden], [data-gate][hidden], [data-popup][hidden] { display: none !important; }
+.sgs-lock { overflow: hidden; }
+
+/* the link that jumps over the menu: seen only when the keyboard reaches it */
+a.skip { position: absolute; left: 8px; top: 8px; z-index: 2000; padding: 12px 16px; background: Canvas; color: CanvasText; transform: translateY(-200%); }
+a.skip:focus { transform: none; }
+
+/* the header menu as a list: each link is laid out as it was when it stood in the nav by itself */
+.sgs-list { list-style: none; margin: 0; padding: 0; }
+.sgs-item { display: flex; position: relative; }
+/* an item that was a button keeps a button's centred words */
+.sgs-item > a:has(~ [data-mega]) { text-align: center; }
+/* the toggle lies over the arrow the link already draws, so nothing new is seen */
+.sgs-item > [data-mega-toggle] { position: absolute; top: 0; right: 0; width: 2.25rem; height: 100%; margin: 0; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; }
+.sgs-item > [data-mega] {
+  position: absolute; left: 0; top: calc(100% + var(--sgs-gap, 12px)); z-index: 100; width: max-content;
+  opacity: 0; visibility: hidden; transform: translateY(-8px) scale(.95);
+  transition: opacity .15s ease .12s, transform .15s ease .12s, visibility 0s linear .27s;
+}
+/* the pointer may cross the space between the item and its list */
+.sgs-item > [data-mega]::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: var(--sgs-gap, 12px); }
+.sgs-item.is-open > [data-mega] { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+@media (hover: hover) { .sgs-item:hover > [data-mega] { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; } }
+/* shut on purpose (Escape, a click elsewhere, the arrow again): at once, and the pointer resting on it does not hold it open */
+.sgs-item.is-shut > [data-mega] { opacity: 0; visibility: hidden; transform: translateY(-8px) scale(.95); transition-delay: 0s, 0s, .15s; }
+@media (prefers-reduced-motion: reduce) { .sgs-item > [data-mega] { transition: none; transform: none; } }
+
+/* a card whose turn it is not, and a film that has not started */
+[data-turn][hidden],[data-film][hidden]{display:none!important}
+
+/* Medleaf v3: "Cities" stays lit and its arrow stays turned while its list is open, as the design's script did it */
+.sgs-item:hover > a:has(~ [data-mega]), .sgs-item.is-open > a:has(~ [data-mega]) { background-color: rgb(255 255 255 / .06); color: #a8fc18; }
+.sgs-item:hover > a:has(~ [data-mega]) > svg, .sgs-item.is-open > a:has(~ [data-mega]) > svg { transform: rotate(180deg); }

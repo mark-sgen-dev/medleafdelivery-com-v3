@@ -1,0 +1,25 @@
+{
+ "design": "Medleaf v3",
+ "pages": [
+  "about/index.html",
+  "contact/index.html",
+  "deals/index.html",
+  "faqs/index.html",
+  "index.html",
+  "rewards/index.html",
+  "weed-delivery/bonsall/index.html",
+  "weed-delivery/carlsbad/index.html",
+  "weed-delivery/del-mar/index.html",
+  "weed-delivery/encinitas/index.html",
+  "weed-delivery/escondido/index.html",
+  "weed-delivery/fallbrook/index.html",
+  "weed-delivery/index.html",
+  "weed-delivery/murrieta/index.html",
+  "weed-delivery/oceanside/index.html",
+  "weed-delivery/poway/index.html",
+  "weed-delivery/san-marcos/index.html",
+  "weed-delivery/solana-beach/index.html",
+  "weed-delivery/temecula/index.html",
+  "weed-delivery/vista/index.html"
+ ]
+}
